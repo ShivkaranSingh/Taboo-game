@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taboo — Game Night</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-container">
+
+    <!-- 1. SETUP SCREEN -->
+    <section id="setup-screen" class="screen">
+      <h1>Taboo</h1>
+
+      <div class="form-group">
+        <label for="team-a-input">Team A Name</label>
+        <input id="team-a-input" type="text" value="Off the Record" />
+      </div>
+
+      <div class="form-group">
+        <label for="team-b-input">Team B Name</label>
+        <input id="team-b-input" type="text" value="Word Warriors" />
+      </div>
+
+      <div class="form-group">
+        <label for="duration-select">Round Timer</label>
+        <select id="duration-select">
+          <option value="60" selected>60 seconds</option>
+          <option value="90">90 seconds</option>
+        </select>
+      </div>
+
+      <!-- JS will populate category checkboxes from taboo_cards.json -->
+      <fieldset id="category-filters">
+        <legend>Categories</legend>
+      </fieldset>
+
+      <button id="start-game-btn" class="btn btn-primary">Start Game</button>
+    </section>
+
+    <!-- 2. PASS-THE-PHONE / INTERMISSION SCREEN -->
+    <section id="intermission-screen" class="screen hidden">
+      <div class="scoreboard">
+        <div class="team-score">
+          <span id="score-label-a">Team A</span>
+          <strong id="score-val-a">0</strong>
+        </div>
+        <div class="team-score">
+          <span id="score-label-b">Team B</span>
+          <strong id="score-val-b">0</strong>
+        </div>
+      </div>
+
+      <div class="intermission-prompt">
+        <p>Up Next</p>
+        <h2 id="next-team-name">Team A</h2>
+        <p class="hint">Hand the phone to the clue-giver.</p>
+      </div>
+
+      <button id="start-turn-btn" class="btn btn-primary">Start Round</button>
+    </section>
+
+    <!-- 3. ACTIVE GAMEPLAY SCREEN -->
+    <section id="game-screen" class="screen hidden">
+      <header class="game-header">
+        <span id="active-team-name">Team A</span>
+        <span id="timer-display" class="timer">60</span>
+        <span id="round-score">Score: 0</span>
+      </header>
+
+      <article class="taboo-card">
+        <span id="card-category" class="category-badge">Category</span>
+        <h2 id="main-word">Silk Board</h2>
+        <ul id="taboo-list" class="taboo-list">
+          <li>Traffic</li>
+          <li>Junction</li>
+          <li>Jam</li>
+          <li>Hours</li>
+          <li>Metro</li>
+        </ul>
+      </article>
+
+      <footer class="action-bar">
+        <button id="btn-taboo" class="btn btn-danger">Taboo (-1)</button>
+        <button id="btn-skip" class="btn btn-neutral">Skip</button>
+        <button id="btn-correct" class="btn btn-success">Correct (+1)</button>
+      </footer>
+    </section>
+
+    <!-- 4. ROUND SUMMARY SCREEN -->
+    <section id="summary-screen" class="screen hidden">
+      <h2>Time's Up!</h2>
+      <p id="round-recap-score">Round points: +4</p>
+
+      <!-- JS lists cards played this round so players can fix accidental taps -->
+      <ul id="round-history-list" class="history-list"></ul>
+
+      <button id="next-turn-btn" class="btn btn-primary">Next Team</button>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

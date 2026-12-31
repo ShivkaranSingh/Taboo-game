@@ -1,0 +1,270 @@
+/* --- 1. RESET & VARIABLES --- */
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --card-bg: #ffffff;
+  --text-light: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-dark: #0f172a;
+
+  --primary: #6366f1;
+  --success: #22c55e;
+  --danger: #ef4444;
+  --neutral: #475569;
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-light);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* --- 2. LAYOUT --- */
+.app-container {
+  max-width: 440px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* --- 3. BUTTONS --- */
+.btn {
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.1s ease, opacity 0.15s ease;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary { background-color: var(--primary); width: 100%; margin-top: auto; }
+.btn-success { background-color: var(--success); }
+.btn-danger  { background-color: var(--danger); }
+.btn-neutral { background-color: var(--neutral); }
+
+/* --- 4. SETUP SCREEN --- */
+#setup-screen h1 {
+  font-size: 2rem;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background-color: var(--surface);
+  color: var(--text-light);
+  font-size: 1rem;
+}
+
+#category-filters {
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#category-filters legend {
+  padding: 0 6px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+#category-filters label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+/* --- 5. INTERMISSION SCREEN --- */
+.scoreboard {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.team-score {
+  background-color: var(--surface);
+  padding: 16px;
+  border-radius: var(--radius);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.team-score span {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.team-score strong {
+  font-size: 2rem;
+}
+
+.intermission-prompt {
+  margin: auto 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.intermission-prompt h2 {
+  font-size: 2.2rem;
+  color: var(--primary);
+}
+
+.hint {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* --- 6. ACTIVE GAMEPLAY SCREEN --- */
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--surface);
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.timer {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #facc15;
+}
+
+.taboo-card {
+  background-color: var(--card-bg);
+  color: var(--text-dark);
+  border-radius: var(--radius);
+  padding: 24px 20px;
+  margin: auto 0;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.category-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--primary);
+  background-color: #eef2ff;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+#main-word {
+  font-size: 1.8rem;
+  font-weight: 800;
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.taboo-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.taboo-list li {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.action-bar {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr 1fr;
+  gap: 10px;
+  margin-top: auto;
+}
+
+/* --- 7. SUMMARY SCREEN --- */
+#summary-screen h2 {
+  text-align: center;
+  font-size: 2rem;
+}
+
+#round-recap-score {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #facc15;
+}
+
+.history-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  max-height: 55dvh;
+}
+
+.history-list li {
+  background-color: var(--surface);
+  padding: 12px 14px;
+  border-radius: 10px;
+  border-left: 4px solid var(--neutral);
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.history-list li.outcome-correct { border-left-color: var(--success); }
+.history-list li.outcome-taboo   { border-left-color: var(--danger); }
+.history-list li.outcome-skip    { border-left-color: var(--neutral); }

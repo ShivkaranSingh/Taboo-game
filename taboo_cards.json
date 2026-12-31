@@ -1,0 +1,866 @@
+[
+  {
+    "id": 1,
+    "word": "Silk Board",
+    "taboo": [
+      "Traffic",
+      "Junction",
+      "Jam",
+      "Hours",
+      "Metro"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 2,
+    "word": "Appraisal",
+    "taboo": [
+      "Hike",
+      "Salary",
+      "Review",
+      "Manager",
+      "Promotion"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 3,
+    "word": "Return to Office (RTO)",
+    "taboo": [
+      "Hybrid",
+      "Commute",
+      "Work from Home",
+      "Badge",
+      "Mandatory"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 4,
+    "word": "Stand-Up Meeting",
+    "taboo": [
+      "Daily",
+      "Scrum",
+      "Update",
+      "Blocker",
+      "Morning"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 5,
+    "word": "ESOPs",
+    "taboo": [
+      "Equity",
+      "Startup",
+      "Vesting",
+      "Shares",
+      "Paper Money"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 6,
+    "word": "Production Outage",
+    "taboo": [
+      "Server",
+      "Down",
+      "Bug",
+      "Pager",
+      "Weekend"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 7,
+    "word": "Indiranagar",
+    "taboo": [
+      "Pubs",
+      "100 Feet Road",
+      "Brewery",
+      "Cafe",
+      "Rent"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 8,
+    "word": "Quick Commerce",
+    "taboo": [
+      "10 Minutes",
+      "Blinkit",
+      "Zepto",
+      "Delivery",
+      "Groceries"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 9,
+    "word": "Outer Ring Road (ORR)",
+    "taboo": [
+      "Traffic",
+      "IT",
+      "Tech Park",
+      "Bellandur",
+      "Commute"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 10,
+    "word": "Notice Period",
+    "taboo": [
+      "Resign",
+      "90 Days",
+      "Quit",
+      "Buyout",
+      "Job"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 11,
+    "word": "Quiet Quitting",
+    "taboo": [
+      "Bare Minimum",
+      "Work",
+      "Resign",
+      "Effort",
+      "Burnout"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 12,
+    "word": "Koramangala",
+    "taboo": [
+      "Startups",
+      "Pubs",
+      "Forum",
+      "Cafes",
+      "South"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 13,
+    "word": "PIP (Performance Improvement Plan)",
+    "taboo": [
+      "Fire",
+      "HR",
+      "Warning",
+      "Manager",
+      "Review"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 14,
+    "word": "Filter Coffee",
+    "taboo": [
+      "South Indian",
+      "Decoction",
+      "Tumbler",
+      "Darshini",
+      "Morning"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 15,
+    "word": "All-Hands Meeting",
+    "taboo": [
+      "CEO",
+      "Town Hall",
+      "Company",
+      "Slides",
+      "Update"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 16,
+    "word": "Auto Anna",
+    "taboo": [
+      "Meter",
+      "Fare",
+      "Rickshaw",
+      "Kannada",
+      "Won't Come"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 17,
+    "word": "Shah Rukh Khan",
+    "taboo": [
+      "King",
+      "Arms",
+      "Bollywood",
+      "Mannat",
+      "Romance"
+    ],
+    "category": "Celebrities, Politicians & Creators"
+  },
+  {
+    "id": 18,
+    "word": "Ravi Kishan",
+    "taboo": [
+      "Bhojpuri",
+      "Gorakhpur",
+      "Money Follows",
+      "Gucci",
+      "Jaldi The Late"
+    ],
+    "category": "Celebrities, Politicians & Creators"
+  },
+  {
+    "id": 19,
+    "word": "Tanmay Bhat",
+    "taboo": [
+      "AIB",
+      "React",
+      "Memes",
+      "YouTube",
+      "Comedy"
+    ],
+    "category": "Celebrities, Politicians & Creators"
+  },
+  {
+    "id": 20,
+    "word": "Samay Raina",
+    "taboo": [
+      "Chess",
+      "Latent",
+      "Dark",
+      "Stream",
+      "Stand-Up"
+    ],
+    "category": "Celebrities, Politicians & Creators"
+  },
+  {
+    "id": 21,
+    "word": "Kusha Kapila",
+    "taboo": [
+      "Billi Maasi",
+      "South Delhi",
+      "Reels",
+      "Fashion",
+      "Influencer"
+    ],
+    "category": "Celebrities, Politicians & Creators"
+  },
+  {
+    "id": 22,
+    "word": "Zakir Khan",
+    "taboo": [
+      "Sakht Launda",
+      "Indore",
+      "Poetry",
+      "Stand-Up",
+      "Pighal"
+    ],
+    "category": "Celebrities, Politicians & Creators"
+  },
+  {
+    "id": 23,
+    "word": "Shashi Tharoor",
+    "taboo": [
+      "English",
+      "Dictionary",
+      "Vocabulary",
+      "Kerala",
+      "Politician"
+    ],
+    "category": "Celebrities, Politicians & Creators"
+  },
+  {
+    "id": 24,
+    "word": "Nirmala Sitharaman",
+    "taboo": [
+      "Budget",
+      "Tax",
+      "Finance",
+      "Minister",
+      "GST"
+    ],
+    "category": "Celebrities, Politicians & Creators"
+  },
+  {
+    "id": 25,
+    "word": "Virat Kohli",
+    "taboo": [
+      "Cricket",
+      "RCB",
+      "Anushka",
+      "Century",
+      "Aggression"
+    ],
+    "category": "Celebrities, Politicians & Creators"
+  },
+  {
+    "id": 26,
+    "word": "Anubhav Singh Bassi",
+    "taboo": [
+      "Stand-Up",
+      "Hostel",
+      "Lawyer",
+      "Cheating",
+      "Waxing"
+    ],
+    "category": "Celebrities, Politicians & Creators"
+  },
+  {
+    "id": 27,
+    "word": "Abhishek Upmanyu",
+    "taboo": [
+      "Stand-Up",
+      "Delhi",
+      "Crime",
+      "Fast",
+      "Comedy"
+    ],
+    "category": "Celebrities, Politicians & Creators"
+  },
+  {
+    "id": 28,
+    "word": "Orry",
+    "taboo": [
+      "Bollywood",
+      "Liver",
+      "Party",
+      "Poses",
+      "Ambani"
+    ],
+    "category": "Celebrities, Politicians & Creators"
+  },
+  {
+    "id": 29,
+    "word": "Narendra Modi",
+    "taboo": [
+      "Prime Minister",
+      "BJP",
+      "Mann Ki Baat",
+      "Gujarat",
+      "Politics"
+    ],
+    "category": "Celebrities, Politicians & Creators"
+  },
+  {
+    "id": 30,
+    "word": "6-7 (Six Seven)",
+    "taboo": [
+      "Number",
+      "Hands",
+      "Meaning",
+      "Viral",
+      "Basketball"
+    ],
+    "category": "Viral Memes & Internet Culture"
+  },
+  {
+    "id": 31,
+    "word": "Nihilist Penguin",
+    "taboo": [
+      "Walk",
+      "Ice",
+      "Mountains",
+      "Colony",
+      "Burnout"
+    ],
+    "category": "Viral Memes & Internet Culture"
+  },
+  {
+    "id": 32,
+    "word": "Aura Farming",
+    "taboo": [
+      "Cool",
+      "Points",
+      "Effort",
+      "Pose",
+      "Energy"
+    ],
+    "category": "Viral Memes & Internet Culture"
+  },
+  {
+    "id": 33,
+    "word": "Varun Dhawan's Side Smile",
+    "taboo": [
+      "Border 2",
+      "Grin",
+      "Face",
+      "Song",
+      "Expression"
+    ],
+    "category": "Viral Memes & Internet Culture"
+  },
+  {
+    "id": 34,
+    "word": "Low Cortisol",
+    "taboo": [
+      "Stress",
+      "Hormone",
+      "Calm",
+      "Unbothered",
+      "Dance"
+    ],
+    "category": "Viral Memes & Internet Culture"
+  },
+  {
+    "id": 35,
+    "word": "Your 6 Could Be My 9",
+    "taboo": [
+      "Perspective",
+      "Upside Down",
+      "Robot Dog",
+      "Summit",
+      "Professor"
+    ],
+    "category": "Viral Memes & Internet Culture"
+  },
+  {
+    "id": 36,
+    "word": "DDLJ",
+    "taboo": [
+      "Train",
+      "Simran",
+      "Raj",
+      "Mustard",
+      "Europe"
+    ],
+    "category": "Movies & TV Shows"
+  },
+  {
+    "id": 37,
+    "word": "Dil Chahta Hai",
+    "taboo": [
+      "Goa",
+      "Three Friends",
+      "Aamir",
+      "Fort",
+      "Road Trip"
+    ],
+    "category": "Movies & TV Shows"
+  },
+  {
+    "id": 38,
+    "word": "Avengers: Doomsday",
+    "taboo": [
+      "Marvel",
+      "Robert Downey Jr.",
+      "Russo",
+      "Multiverse",
+      "2026"
+    ],
+    "category": "Movies & TV Shows"
+  },
+  {
+    "id": 39,
+    "word": "Doctor Doom",
+    "taboo": [
+      "Mask",
+      "Latveria",
+      "Villain",
+      "Iron Man",
+      "Victor"
+    ],
+    "category": "Movies & TV Shows"
+  },
+  {
+    "id": 40,
+    "word": "3 Idiots",
+    "taboo": [
+      "Engineering",
+      "Rancho",
+      "All Is Well",
+      "College",
+      "Virus"
+    ],
+    "category": "Movies & TV Shows"
+  },
+  {
+    "id": 41,
+    "word": "Zindagi Na Milegi Dobara",
+    "taboo": [
+      "Spain",
+      "Bachelor",
+      "Skydiving",
+      "Tomatoes",
+      "Hrithik"
+    ],
+    "category": "Movies & TV Shows"
+  },
+  {
+    "id": 42,
+    "word": "Hera Pheri",
+    "taboo": [
+      "Babu Bhaiya",
+      "Raju",
+      "Shyam",
+      "Money",
+      "Scheme"
+    ],
+    "category": "Movies & TV Shows"
+  },
+  {
+    "id": 43,
+    "word": "Panchayat",
+    "taboo": [
+      "Phulera",
+      "Sachiv Ji",
+      "Pradhan",
+      "Lauki",
+      "Web Series"
+    ],
+    "category": "Movies & TV Shows"
+  },
+  {
+    "id": 44,
+    "word": "Gangs of Wasseypur",
+    "taboo": [
+      "Faizal",
+      "Sardar Khan",
+      "Revenge",
+      "Coal",
+      "Anurag Kashyap"
+    ],
+    "category": "Movies & TV Shows"
+  },
+  {
+    "id": 45,
+    "word": "Jab We Met",
+    "taboo": [
+      "Geet",
+      "Train",
+      "Shahid",
+      "Kareena",
+      "Bhatinda"
+    ],
+    "category": "Movies & TV Shows"
+  },
+  {
+    "id": 46,
+    "word": "Shark Tank India",
+    "taboo": [
+      "Pitch",
+      "Equity",
+      "Doglapan",
+      "Investors",
+      "Valuation"
+    ],
+    "category": "Movies & TV Shows"
+  },
+  {
+    "id": 47,
+    "word": "Kabhi Khushi Kabhie Gham",
+    "taboo": [
+      "Poo",
+      "Helicopter",
+      "Family",
+      "Karan Johar",
+      "Amitabh"
+    ],
+    "category": "Movies & TV Shows"
+  },
+  {
+    "id": 48,
+    "word": "Situationship",
+    "taboo": [
+      "Label",
+      "Casual",
+      "Dating",
+      "Complicated",
+      "Exclusive"
+    ],
+    "category": "Love, Dating, Marriage & Gossip"
+  },
+  {
+    "id": 49,
+    "word": "Ghosting",
+    "taboo": [
+      "Disappear",
+      "Text",
+      "Reply",
+      "Ignore",
+      "Vanish"
+    ],
+    "category": "Love, Dating, Marriage & Gossip"
+  },
+  {
+    "id": 50,
+    "word": "Hinge",
+    "taboo": [
+      "Prompt",
+      "App",
+      "Match",
+      "Dating",
+      "Rose"
+    ],
+    "category": "Love, Dating, Marriage & Gossip"
+  },
+  {
+    "id": 51,
+    "word": "Arranged Marriage",
+    "taboo": [
+      "Parents",
+      "Biodata",
+      "Rishta",
+      "Matchmaking",
+      "Family"
+    ],
+    "category": "Love, Dating, Marriage & Gossip"
+  },
+  {
+    "id": 52,
+    "word": "Red Flag",
+    "taboo": [
+      "Warning",
+      "Toxic",
+      "Sign",
+      "Avoid",
+      "Behavior"
+    ],
+    "category": "Love, Dating, Marriage & Gossip"
+  },
+  {
+    "id": 53,
+    "word": "Office Romance",
+    "taboo": [
+      "Coworker",
+      "HR",
+      "Secret",
+      "Workplace",
+      "Dating"
+    ],
+    "category": "Love, Dating, Marriage & Gossip"
+  },
+  {
+    "id": 54,
+    "word": "Spilling the Tea",
+    "taboo": [
+      "Gossip",
+      "Drama",
+      "Secret",
+      "Rumor",
+      "Juicy"
+    ],
+    "category": "Love, Dating, Marriage & Gossip"
+  },
+  {
+    "id": 55,
+    "word": "Breadcrumbing",
+    "taboo": [
+      "Attention",
+      "Lead On",
+      "Text",
+      "Flirt",
+      "Effort"
+    ],
+    "category": "Love, Dating, Marriage & Gossip"
+  },
+  {
+    "id": 56,
+    "word": "Benching",
+    "taboo": [
+      "Backup",
+      "Option",
+      "Dating",
+      "Keep",
+      "Sideline"
+    ],
+    "category": "Love, Dating, Marriage & Gossip"
+  },
+  {
+    "id": 57,
+    "word": "Bumble",
+    "taboo": [
+      "Yellow",
+      "Women",
+      "First Move",
+      "App",
+      "Swipe"
+    ],
+    "category": "Love, Dating, Marriage & Gossip"
+  },
+  {
+    "id": 58,
+    "word": "Sangeet",
+    "taboo": [
+      "Dance",
+      "Wedding",
+      "Choreographer",
+      "Music",
+      "Night"
+    ],
+    "category": "Love, Dating, Marriage & Gossip"
+  },
+  {
+    "id": 59,
+    "word": "Green Flag",
+    "taboo": [
+      "Healthy",
+      "Good",
+      "Sign",
+      "Relationship",
+      "Safe"
+    ],
+    "category": "Love, Dating, Marriage & Gossip"
+  },
+  {
+    "id": 60,
+    "word": "Soft Launch",
+    "taboo": [
+      "Instagram",
+      "Partner",
+      "Story",
+      "Hand",
+      "Reveal"
+    ],
+    "category": "Love, Dating, Marriage & Gossip"
+  },
+  {
+    "id": 61,
+    "word": "Delulu",
+    "taboo": [
+      "Delusional",
+      "Fantasy",
+      "Reality",
+      "Solulu",
+      "Crazy"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 62,
+    "word": "Rizz",
+    "taboo": [
+      "Charm",
+      "Flirt",
+      "Charisma",
+      "Game",
+      "Smooth"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 63,
+    "word": "No Cap",
+    "taboo": [
+      "Lie",
+      "Honest",
+      "Real",
+      "Truth",
+      "Seriously"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 64,
+    "word": "Let Him Cook",
+    "taboo": [
+      "Space",
+      "Talent",
+      "Idea",
+      "Wait",
+      "Kitchen"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 65,
+    "word": "Main Character Energy",
+    "taboo": [
+      "Protagonist",
+      "Attention",
+      "Movie",
+      "Center",
+      "Confidence"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 66,
+    "word": "The Ick",
+    "taboo": [
+      "Turn-Off",
+      "Sudden",
+      "Cringe",
+      "Disgust",
+      "Dating"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 67,
+    "word": "Gatekeep",
+    "taboo": [
+      "Secret",
+      "Share",
+      "Hide",
+      "Exclusive",
+      "Information"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 68,
+    "word": "Gaslight",
+    "taboo": [
+      "Manipulate",
+      "Crazy",
+      "Lie",
+      "Doubt",
+      "Reality"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 69,
+    "word": "Ate (Left No Crumbs)",
+    "taboo": [
+      "Slay",
+      "Amazing",
+      "Perfect",
+      "Performance",
+      "Good"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 70,
+    "word": "Touch Grass",
+    "taboo": [
+      "Outside",
+      "Internet",
+      "Chronically Online",
+      "Nature",
+      "Break"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 71,
+    "word": "Beige Flag",
+    "taboo": [
+      "Weird",
+      "Quirky",
+      "Neutral",
+      "Dating",
+      "Trait"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 72,
+    "word": "Roman Empire",
+    "taboo": [
+      "Think",
+      "Often",
+      "History",
+      "Obsession",
+      "Daily"
+    ],
+    "category": "Gen Z Slang"
+  }
+]

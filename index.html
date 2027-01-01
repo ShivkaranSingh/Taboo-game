@@ -24,13 +24,24 @@
       </div>
 
       <div class="form-group">
-        <label for="duration-select">Round Timer</label>
-        <select id="duration-select">
-          <option value="15" selected>15 seconds</option>
-          <option value="45" selected>45 seconds</option>
-          <option value="60" selected>60 seconds</option>
+        <label for="mode-select">Game Mode</label>
+        <select id="mode-select">
+          <option value="classic" selected>Classic Taboo</option>
+          <option value="catchphrase">Catchphrase (Random 10–60s)</option>
         </select>
       </div>
+
+      <div id="duration-group" class="form-group">
+        <label for="duration-select">Round Timer</label>
+        <select id="duration-select">
+          <option value="60" selected>60 seconds</option>
+          <option value="45">45 seconds</option>
+          <option value="30">30 seconds</option>
+          <option value="15">15 seconds</option>
+          <option value="90">90 seconds</option>
+        </select>
+      </div>
+
 
       <!-- JS will populate category checkboxes from taboo_cards.json -->
       <fieldset id="category-filters">

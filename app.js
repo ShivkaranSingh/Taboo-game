@@ -8,11 +8,62 @@ const state = {
     { name: "Word Warriors", score: 0 }
   ],
   activeTeam: 0, // 0 for Team A, 1 for Team B
+  mode: "catchphrase", // "classic" or "catchphrase",
   roundDuration: 60,
   timeLeft: 60,
   timerId: null,
   roundHistory: [] // { word, outcome: 'correct' | 'taboo' | 'skip', delta }
 };
+
+// --- AUDIO (Web Audio API) ---
+let audioCtx = null;
+
+function initAudio() {
+  if (!audioCtx) {
+    const AudioContext = window.AudioContext || window.webkitAudioContext;
+    audioCtx = new AudioContext();
+  }
+  // Mobile browsers suspend audio until a user tap
+  if (audioCtx.state === "suspended") {
+    audioCtx.resume();
+  }
+}
+
+function playTick() {
+  if (!audioCtx) return;
+  const osc = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+
+  osc.type = "triangle";
+  osc.frequency.setValueAtTime(800, audioCtx.currentTime); // crisp clock-tick pitch
+
+  gain.gain.setValueAtTime(0.15, audioCtx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.04); // 40ms click
+
+  osc.connect(gain);
+  gain.connect(audioCtx.destination);
+
+  osc.start();
+  osc.stop(audioCtx.currentTime + 0.04);
+}
+
+function playBuzzer() {
+  if (!audioCtx) return;
+  const osc = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+
+  osc.type = "sawtooth";
+  osc.frequency.setValueAtTime(150, audioCtx.currentTime); // low buzzer tone
+
+  gain.gain.setValueAtTime(0.25, audioCtx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.6); // 600ms buzz
+
+  osc.connect(gain);
+  gain.connect(audioCtx.destination);
+
+  osc.start();
+  osc.stop(audioCtx.currentTime + 0.6);
+}
 
 // --- 2. DOM REFERENCES ---
 const screens = {
@@ -25,6 +76,8 @@ const screens = {
 const els = {
   teamAInput: document.getElementById("team-a-input"),
   teamBInput: document.getElementById("team-b-input"),
+  modeSelect: document.getElementById("mode-select"),
+  durationGroup: document.getElementById("duration-group"),
   durationSelect: document.getElementById("duration-select"),
   categoryFilters: document.getElementById("category-filters"),
 
@@ -94,6 +147,7 @@ function startGame() {
   state.teams[1].score = 0;
   state.activeTeam = 0;
   state.roundDuration = Number(els.durationSelect.value);
+  state.mode = els.modeSelect.value;
 
   const filtered = state.allCards.filter(c => selectedCats.includes(c.category));
   state.deck = shuffle(filtered);
@@ -112,7 +166,16 @@ function showIntermission() {
 }
 
 function startTurn() {
-  state.timeLeft = state.roundDuration;
+
+  initAudio(); // Must run inside a click handler so mobile browsers allow sound
+
+  const isCatchphrase = state.mode === "catchphrase";
+
+  // Random integer between 10 and 60 (inclusive)
+  state.timeLeft = isCatchphrase
+    ? Math.floor(Math.random() * 51) + 10
+    : state.roundDuration;
+
   state.roundHistory = [];
 
   els.activeTeamName.textContent = state.teams[state.activeTeam].name;
@@ -121,11 +184,15 @@ function startTurn() {
   renderCurrentCard();
   showScreen("game");
 
+  playTick(); // First tick immediately on start
+
   state.timerId = setInterval(() => {
     state.timeLeft--;
     els.timerDisplay.textContent = state.timeLeft;
     if (state.timeLeft <= 0) {
       endTurn();
+    } else {
+      playTick();
     }
   }, 1000);
 }
@@ -163,6 +230,8 @@ function updateRoundScoreDisplay() {
 function endTurn() {
   clearInterval(state.timerId);
 
+  playBuzzer();
+
   const roundTotal = state.roundHistory.reduce((sum, item) => sum + item.delta, 0);
   els.roundRecapScore.textContent = `Round points: ${roundTotal >= 0 ? "+" : ""}${roundTotal}`;
 
@@ -179,11 +248,17 @@ function nextTurn() {
 }
 
 // --- 6. EVENT LISTENERS ---
+
 document.getElementById("start-game-btn").addEventListener("click", startGame);
 document.getElementById("start-turn-btn").addEventListener("click", startTurn);
 document.getElementById("btn-correct").addEventListener("click", () => handleAction("correct"));
 document.getElementById("btn-taboo").addEventListener("click", () => handleAction("taboo"));
 document.getElementById("btn-skip").addEventListener("click", () => handleAction("skip"));
 document.getElementById("next-turn-btn").addEventListener("click", nextTurn);
+
+els.modeSelect.addEventListener("change", () => {
+  const isCatchphrase = els.modeSelect.value === "catchphrase";
+  els.durationGroup.classList.toggle("hidden", isCatchphrase);
+});
 
 init();

@@ -121,7 +121,7 @@
   },
   {
     "id": 11,
-    "word": "Quiet Quitting",
+    "word": "I Quiet",
     "taboo": [
       "Bare Minimum",
       "Work",
@@ -181,7 +181,7 @@
   },
   {
     "id": 16,
-    "word": "Auto Anna",
+    "word": "Rapido",
     "taboo": [
       "Meter",
       "Fare",
@@ -361,12 +361,12 @@
   },
   {
     "id": 31,
-    "word": "Nihilist Penguin",
+    "word": "Punch the Monkey",
     "taboo": [
-      "Walk",
-      "Ice",
-      "Mountains",
-      "Colony",
+      "Japan",
+      "Animal",
+      "Baby",
+      "toy",
       "Burnout"
     ],
     "category": "Viral Memes & Internet Culture"
@@ -409,13 +409,13 @@
   },
   {
     "id": 35,
-    "word": "Your 6 Could Be My 9",
+    "word": "Money Follows",
     "taboo": [
-      "Perspective",
-      "Upside Down",
-      "Robot Dog",
-      "Summit",
-      "Professor"
+      "Ravi Kishan",
+      "Money",
+      "My Brother",
+      "Parliament",
+      "Podcast"
     ],
     "category": "Viral Memes & Internet Culture"
   },
@@ -862,5 +862,389 @@
       "Daily"
     ],
     "category": "Gen Z Slang"
+  },
+  {
+    "id": 73,
+    "word": "King",
+    "taboo": [
+      "Queen",
+      "Shah Rukh Khan",
+      "SRK",
+      "Movie",
+      "Bollywood"
+    ],
+    "category": "Movies & TV Shows"
+  },
+  {
+    "id": 74,
+    "word": "Milano",
+    "taboo": [
+      "Ice Cream",
+      "Gelato",
+      "Indirinagar",
+      "waffel",
+      "Metro"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 75,
+    "word": "Clock It",
+    "taboo": [
+      "Notice",
+      "Catch",
+      "Spot",
+      "Realize",
+      "Tea"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 76,
+    "word": "Mid",
+    "taboo": [
+      "Average",
+      "Mediocre",
+      "Boring",
+      "Basic",
+      "Okay"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 77,
+    "word": "Glazing",
+    "taboo": [
+      "Praise",
+      "Hype",
+      "Suck Up",
+      "Obsessed",
+      "Overrated"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 78,
+    "word": "Crash Out",
+    "taboo": [
+      "Angry",
+      "Rage",
+      "Freak Out",
+      "Lose It",
+      "Overreact"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 79,
+    "word": "Cooked",
+    "taboo": [
+      "Done",
+      "Screwed",
+      "Failed",
+      "Finished",
+      "Ruined"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 80,
+    "word": "Sus",
+    "taboo": [
+      "Suspicious",
+      "Among Us",
+      "Sketchy",
+      "Shady",
+      "Weird"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 81,
+    "word": "Simp",
+    "taboo": [
+      "Obsessed",
+      "Crush",
+      "Desperate",
+      "Attention",
+      "Worship"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 82,
+    "word": "Bussin'",
+    "taboo": [
+      "Good",
+      "Food",
+      "Delicious",
+      "Amazing",
+      "Tasty"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 83,
+    "word": "Lowkey",
+    "taboo": [
+      "Secretly",
+      "Quietly",
+      "Subtle",
+      "Slightly",
+      "Kind Of"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 84,
+    "word": "Bet",
+    "taboo": [
+      "Okay",
+      "Deal",
+      "Agree",
+      "Sure",
+      "Yes"
+    ],
+    "category": "Gen Z Slang"
+  },
+  {
+    "id": 85,
+    "word": "LPA",
+    "taboo": [
+      "Salary",
+      "Lakhs",
+      "Package",
+      "Annual",
+      "CTC"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 86,
+    "word": "Job Switch",
+    "taboo": [
+      "Resign",
+      "Hike",
+      "New Company",
+      "Offer",
+      "Leave"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 87,
+    "word": "CTC",
+    "taboo": [
+      "Salary",
+      "In-Hand",
+      "Package",
+      "Gross",
+      "Offer Letter"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 88,
+    "word": "LeetCode",
+    "taboo": [
+      "Coding",
+      "Interview",
+      "DSA",
+      "Algorithm",
+      "Practice"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 89,
+    "word": "Moonlighting",
+    "taboo": [
+      "Second Job",
+      "Freelance",
+      "Secret",
+      "Side Hustle",
+      "Ethics"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 90,
+    "word": "Variable Pay",
+    "taboo": [
+      "Bonus",
+      "Performance",
+      "Appraisal",
+      "Fixed",
+      "Percentage"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 91,
+    "word": "Sprint",
+    "taboo": [
+      "Agile",
+      "Two Weeks",
+      "Jira",
+      "Tickets",
+      "Scrum"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 92,
+    "word": "Circle Back",
+    "taboo": [
+      "Later",
+      "Follow Up",
+      "Email",
+      "Corporate",
+      "Meeting"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 93,
+    "word": "Layoff",
+    "taboo": [
+      "Fired",
+      "Cost Cutting",
+      "Severance",
+      "HR",
+      "Downsize"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 94,
+    "word": "LinkedIn Lunatic",
+    "taboo": [
+      "Post",
+      "Humblebrag",
+      "Agree",
+      "Corporate",
+      "Cringe"
+    ],
+    "category": "Bengaluru Tech & Corporate Life"
+  },
+  {
+    "id": 95,
+    "word": "Fart",
+    "taboo": [
+      "Gas",
+      "Smell",
+      "Butt",
+      "Silent",
+      "Sound"
+    ],
+    "category": "Goofy, Awkward & Everyday"
+  },
+  {
+    "id": 96,
+    "word": "Underwear",
+    "taboo": [
+      "Briefs",
+      "Boxers",
+      "Panties",
+      "Innerwear",
+      "Clothes"
+    ],
+    "category": "Goofy, Awkward & Everyday"
+  },
+  {
+    "id": 97,
+    "word": "Bra",
+    "taboo": [
+      "Strap",
+      "Hook",
+      "Lingerie",
+      "Chest",
+      "Support"
+    ],
+    "category": "Goofy, Awkward & Everyday"
+  },
+  {
+    "id": 98,
+    "word": "Manicure",
+    "taboo": [
+      "Nails",
+      "Salon",
+      "Polish",
+      "Hands",
+      "Cuticles"
+    ],
+    "category": "Goofy, Awkward & Everyday"
+  },
+  {
+    "id": 99,
+    "word": "Wedgie",
+    "taboo": [
+      "Underwear",
+      "Stuck",
+      "Pull",
+      "Pants",
+      "Uncomfortable"
+    ],
+    "category": "Goofy, Awkward & Everyday"
+  },
+  {
+    "id": 100,
+    "word": "Dandruff",
+    "taboo": [
+      "Hair",
+      "Flakes",
+      "Scalp",
+      "Shampoo",
+      "White"
+    ],
+    "category": "Goofy, Awkward & Everyday"
+  },
+  {
+    "id": 101,
+    "word": "Snoring",
+    "taboo": [
+      "Sleep",
+      "Loud",
+      "Nose",
+      "Bed",
+      "Sound"
+    ],
+    "category": "Goofy, Awkward & Everyday"
+  },
+  {
+    "id": 102,
+    "word": "Pimple",
+    "taboo": [
+      "Acne",
+      "Face",
+      "Pop",
+      "Zit",
+      "Skin"
+    ],
+    "category": "Goofy, Awkward & Everyday"
+  },
+  {
+    "id": 103,
+    "word": "Waxing",
+    "taboo": [
+      "Hair",
+      "Pain",
+      "Salon",
+      "Strip",
+      "Smooth"
+    ],
+    "category": "Goofy, Awkward & Everyday"
+  },
+  {
+    "id": 104,
+    "word": "Burp",
+    "taboo": [
+      "Belch",
+      "Gas",
+      "Soda",
+      "Stomach",
+      "Mouth"
+    ],
+    "category": "Goofy, Awkward & Everyday"
   }
 ]
